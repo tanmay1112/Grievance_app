@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "543567728963",
+    "project_id": "pg-dev-fb90f",
+    "storage_bucket": "pg-dev-fb90f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543567728963:android:0b7eaf9e6d76b0a1159ff6",
+        "android_client_info": {
+          "package_name": "com.example.dpg_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArwkGNnlRb1Xt8Yu4VXcviuxsOGOTG7Zk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543567728963:android:4972c00170261caa159ff6",
+        "android_client_info": {
+          "package_name": "com.example.grievance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArwkGNnlRb1Xt8Yu4VXcviuxsOGOTG7Zk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
